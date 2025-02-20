@@ -1,3 +1,5 @@
+# Reload Extension Manifest
+
 Suppose you are developing an extension and you modified the manifest file, e.g. add a command or modified the permissions.
 
 The app doesn't know when you modified the file, thus you will need to manually reload. 
